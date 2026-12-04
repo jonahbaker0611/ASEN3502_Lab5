@@ -18,7 +18,7 @@ theta0 = [p0; 0];
 
 
 %options:
-opts=optimset('TolX',1e-3,'TolFun',1e-8,'MaxFunEvals',5000,'MaxIter',2000);
+opts=optimset('TolX',1e-4,'TolFun',1e-8,'MaxFunEvals',5000,'MaxIter',2000);
 
 %define true position for error calculations
 [lat,lon,h] = ecef2lla_simple(NIST.p_true);
