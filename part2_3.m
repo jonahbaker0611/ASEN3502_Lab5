@@ -25,7 +25,7 @@ iono_model = @(sats,p) iono_delay(elevation_deg(sats,p),tec_model(16));
 real_cost = @(theta) gps_cost(theta,sats,P,iono_model);
 
 %optimize the model
-opts=optimset('TolX',1e-3,'TolFun',1e-8,'MaxFunEvals',5000,'MaxIter',2000);
+opts=optimset('TolX',1e-4,'TolFun',1e-8,'MaxFunEvals',5000,'MaxIter',2000);
 [opti_theta,min_cost]=fminsearch(real_cost,theta0,opts);
 
 %find error
